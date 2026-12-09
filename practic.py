@@ -95,6 +95,18 @@ l2 = ListNode(5, ListNode(6, ListNode(4)))
 # Output
 result = addTwoNumbers(l1, l2)
 
+
+
+# Find factorial of a number
+num = 5
+fact = 1
+
+for i in range(1, num + 1):
+    fact = fact * i
+
+print("Factorial is:", fact)
+
+
 while result:
     print(result.val, end=" ")
     result = result.next
